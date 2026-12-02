@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0010-regular-expression-matching) |
 | [0076-minimum-window-substring](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0409-longest-palindrome](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0409-longest-palindrome) |
+| [0647-palindromic-substrings](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0647-palindromic-substrings) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [0784-letter-case-permutation](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0784-letter-case-permutation) |
 | [0844-backspace-string-compare](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0844-backspace-string-compare) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0086-partition-list](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0086-partition-list) |
 | [0148-sort-list](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0148-sort-list) |
+| [0647-palindromic-substrings](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0647-palindromic-substrings) |
 | [0844-backspace-string-compare](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0844-backspace-string-compare) |
 | [0962-maximum-width-ramp](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0962-maximum-width-ramp) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/08817711624aiml-coder/Leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0233-number-of-digit-one](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0233-number-of-digit-one) |
 | [0518-coin-change-ii](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0542-01-matrix) |
+| [0647-palindromic-substrings](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0647-palindromic-substrings) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
 | [0907-sum-of-subarray-minimums](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [1000-minimum-cost-to-merge-stones](https://github.com/08817711624aiml-coder/Leetcode/tree/master/1000-minimum-cost-to-merge-stones) |

@@ -453,4 +453,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/08817711624aiml-coder/Leetcode/tree/master/1201-ugly-number-iii) |
+## Database
+|  |
+| ------- |
+| [0178-rank-scores](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0178-rank-scores) |
 <!---LeetCode Topics End-->

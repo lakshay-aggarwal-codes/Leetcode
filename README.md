@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/08817711624aiml-coder/Leetcode/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/08817711624aiml-coder/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2054-two-best-non-overlapping-events](https://github.com/08817711624aiml-coder/Leetcode/tree/master/2054-two-best-non-overlapping-events) |
+| [2256-minimum-average-difference](https://github.com/08817711624aiml-coder/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2747-count-zero-request-servers](https://github.com/08817711624aiml-coder/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/08817711624aiml-coder/Leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/08817711624aiml-coder/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1000-minimum-cost-to-merge-stones](https://github.com/08817711624aiml-coder/Leetcode/tree/master/1000-minimum-cost-to-merge-stones) |
 | [1352-product-of-the-last-k-numbers](https://github.com/08817711624aiml-coder/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/08817711624aiml-coder/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2256-minimum-average-difference](https://github.com/08817711624aiml-coder/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/08817711624aiml-coder/Leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3904-smallest-stable-index-ii](https://github.com/08817711624aiml-coder/Leetcode/tree/master/3904-smallest-stable-index-ii) |
 ## String

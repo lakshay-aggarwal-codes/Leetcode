@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0310-minimum-height-trees](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0310-minimum-height-trees) |
 | [0404-sum-of-left-leaves](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0404-sum-of-left-leaves) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/08817711624aiml-coder/Leetcode/tree/master/1026-maximum-difference-between-node-and-ancestor) |
@@ -420,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0404-sum-of-left-leaves](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0404-sum-of-left-leaves) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/08817711624aiml-coder/Leetcode/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/08817711624aiml-coder/Leetcode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
@@ -429,11 +431,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0096-unique-binary-search-trees) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0404-sum-of-left-leaves](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0404-sum-of-left-leaves) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/08817711624aiml-coder/Leetcode/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/08817711624aiml-coder/Leetcode/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
@@ -491,4 +495,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/08817711624aiml-coder/Leetcode/tree/master/2301-match-substring-after-replacement) |
+## Binary Lifting
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/08817711624aiml-coder/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 <!---LeetCode Topics End-->
